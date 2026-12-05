@@ -233,6 +233,7 @@ _Catch SI/EMC problems before fab — boards are expensive, simulation is free._
 | [🔧 rtl_433](https://github.com/merbanan/rtl_433) | Program to decode radio transmissions from devices on the ISM bands (and other frequencies). | GPL-2.0 |
 | [📡 FISSURE](https://github.com/ainfosec/FISSURE) | The RF and reverse engineering framework for everyone. Follow and ★ to show your support! | GPL-3.0 |
 | [📡 Artemis](https://github.com/AresValley/Artemis) | Radio Signals Recognition Manual. | GPL-3.0 |
+| [📐 Tovior PCB Impedance Calculator](https://tovior.com/resources/impedance-calculator/) | Browser-based microstrip and stripline impedance & trace-width planning calculator (single-ended & differential, mil/mm). | Free |
 
 ---
 

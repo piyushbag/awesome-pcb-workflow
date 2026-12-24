@@ -257,6 +257,7 @@ _Place, route, and verify your board geometry._
 | [🔩 FreeCAD KiCad StepUp](https://github.com/easyw/kicad-StepUp) | Bi-directional mechanical/PCB co-design — changes sync both ways.  | LGPL-2.0 |
 | [📐 OpenSCAD](https://openscad.org)                              | Parametric enclosure design from PCB dimensions via script.        | GPL-2.0  |
 | [🌐 Diode.io](https://www.withdiode.com)                         | Browser-based 3D PCB viewer for sharing designs with stakeholders. | Free     |
+| [🔌 IC Test Socket CAD Library](https://github.com/uu0913199-dot/ic-test-socket-3d-step-library) | 54 JEDEC & power IC test socket 3D STEP (AP214) / 2D DXF keep-out models + PyPI warpage/force CLI. | MIT |
 
 ---
 

@@ -330,6 +330,7 @@ _Let code do the repetitive design work._
 | [🌐 JITX](https://www.jitx.com)                                     | Design-intent language for PCB automation (free tier available).               | Proprietary (free tier) |
 | [🐍 gdsfactory](https://github.com/gdsfactory/gdsfactory)           | Python-driven photonic / mixed PCB chip layout with automated DRC.             | MIT                     |
 | [🔧 pcbflow](https://github.com/michaelgale/pcbflow)                | Python scripting layer over KiCad pcbnew for programmatic board generation.    | MIT                     |
+| [🔌 pcb3d-agent](https://github.com/StanleyChanH/pcb3d-agent)       | Evidence-gated hardware design kit for coding agents — 9 Agent Skills drive LCEDA/EasyEDA Pro through its CLI from spec to DRC-clean PCB, JLCPCB fab files and a 3D-printed enclosure. | Apache-2.0              |
 
 ---
 
